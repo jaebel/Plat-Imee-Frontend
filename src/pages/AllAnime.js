@@ -39,7 +39,7 @@ const AllAnime = () => {
     setError('');
 
     axios
-      .get(`https://api.jikan.moe/v4/anime?page=${page}`, {
+      .get(`https://api.tenrai.org/v1/anime?page=${page}`, {
         signal: controller.signal,
       })
       .then(res => {

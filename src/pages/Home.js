@@ -9,7 +9,7 @@ const Home = () => {
 
   useEffect(() => {
     axios
-      .get('https://api.jikan.moe/v4/seasons/now')
+      .get('https://api.tenrai.org/v1/seasons/now')
       .then(res => setSeasonalAnime(res.data.data.slice(0, 6)))
       .catch(err => console.error('Failed to fetch seasonal anime:', err));
   }, []);

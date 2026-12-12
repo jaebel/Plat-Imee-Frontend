@@ -39,7 +39,7 @@ const SeasonalAnime = () => {
     setError('');
 
     axios
-      .get(`https://api.jikan.moe/v4/seasons/now?page=${page}`, {
+      .get(`https://api.tenrai.org/v1/seasons/now?page=${page}`, {
         signal: controller.signal,
       })
       .then(res => {

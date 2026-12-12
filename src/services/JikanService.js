@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const JIKAN_BASE_URL = 'https://api.jikan.moe/v4';
+const JIKAN_BASE_URL = 'https://api.tenrai.org/v1';
 
 const JikanService = {
   /**

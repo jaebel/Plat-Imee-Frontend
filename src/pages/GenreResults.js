@@ -46,7 +46,7 @@ const GenreResults = () => {
     setLoading(true);
     setError('');
 
-    const url = `https://api.jikan.moe/v4/anime?genres=${genres}&page=${page}`;
+    const url = `https://api.tenrai.org/v1/anime?genres=${genres}&page=${page}`;
 
     axios
       .get(url, { signal: controller.signal })

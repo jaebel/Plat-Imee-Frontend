@@ -197,7 +197,7 @@ const SearchAnime = () => {
     const fetchWithRetry = async (retries = 1) => {
       try {
         const res = await axios.get(
-          `https://api.jikan.moe/v4/anime?q=${encodeURIComponent(query)}&page=${page}`,
+          `https://api.tenrai.org/v1/anime?q=${encodeURIComponent(query)}&page=${page}`,
           { signal: controller.signal, timeout: 8000 }
         );
         setAnimeList(res.data.data || []);

@@ -39,7 +39,7 @@ const UpcomingAnime = () => {
     setError('');
 
     axios
-      .get(`https://api.jikan.moe/v4/seasons/upcoming?page=${page}`, {
+      .get(`https://api.tenrai.org/v1/seasons/upcoming?page=${page}`, {
         signal: controller.signal,
       })
       .then(res => {

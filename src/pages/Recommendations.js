@@ -19,7 +19,7 @@ const delay = (ms) => new Promise((r) => setTimeout(r, ms));
 const fetchWithRetry = async (id, retries = 4, delayMs = 1500) => {
   for (let attempt = 1; attempt <= retries; attempt++) {
     try {
-      const res = await axios.get(`https://api.jikan.moe/v4/anime/${id}`);
+      const res = await axios.get(`https://api.tenrai.org/v1/anime/${id}`);
       return res.data.data;
     } catch (err) {
       if (attempt === retries) return null;
